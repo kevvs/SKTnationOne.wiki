@@ -3,6 +3,7 @@ area.txt
 	Координаты рассматриваемой сетки
 	
   Полные координаты
+
 	xmin - минимум по x
 	xmax - максимум по x
 	ymin - минимум по y
@@ -15,6 +16,7 @@ area.txt
 	znum - число ячеек по z
         
    Закрашенные области
+
 	incnum - количество областей
 	includes[] - границы областей incnum * [xmin, xmax, ymin, ymax, zmin, zmax, xnum, ynum, znum]
 
