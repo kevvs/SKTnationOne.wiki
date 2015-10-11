@@ -45,6 +45,8 @@ config.txt
 Пример json файла
 
 ```javascript
+json file
+
 var data = {
 	area : {
 		xmin : 1,
@@ -55,9 +57,7 @@ var data = {
 		zmax : 2,
 		xnum : 1,
 		ynum : 2,
-		znum : 3
-	},
-	receivers : {
+		znum : 3,		
 		incnum : 4,
 		includes : [
 			{
@@ -101,6 +101,28 @@ var data = {
 				ynum : 2,
 				znum : 3
 			}
+		]
+	},
+	receivers : {
+		N : 1600,
+		receivers.first : [
+			{
+				x : 1,
+				y : 1,
+				z : 1
+			}, {
+				x : 1,
+				y : 1,
+				z : 1
+			}, {
+				x : 1,
+				y : 1,
+				z : 1
+			}, {
+				x : 1,
+				y : 1,
+				z : 1
+			},...
 		]
 	},
 	config : {
