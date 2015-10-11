@@ -44,8 +44,7 @@ config.txt
 
 Пример json файла
 
-json file
-
+```javascript
 var data = {
 	area : {
 		xmin : 1,
@@ -116,3 +115,4 @@ var data = {
 		gamma_diff : 1
 	}
 }
+```
