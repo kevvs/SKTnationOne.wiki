@@ -105,7 +105,7 @@ var data = {
 	},
 	receivers : {
 		N : 1600,
-		receivers.first : [
+		rcvr : [
 			{
 				x : 1,
 				y : 1,
