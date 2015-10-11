@@ -40,3 +40,79 @@ config.txt
 	dgamma 			- шаг увеличения gamma
 	gamma_coeff 	        - на сколько порядков может возрасти значение функционала
 	gamma_diff 		- разница между соседями, которую считаем уже разницей
+
+
+Пример json файла
+
+json file
+
+var data = {
+	area : {
+		xmin : 1,
+		xmax : 2,
+		ymin : 1,
+		ymax : 2,
+		zmin : 1,
+		zmax : 2,
+		xnum : 1,
+		ynum : 2,
+		znum : 3
+	},
+	receivers : {
+		incnum : 4,
+		includes : [
+			{
+				xmin : 1,
+				xmax : 2,
+				ymin : 1,
+				ymax : 2,
+				zmin : 1,
+				zmax : 2,
+				xnum : 1,
+				ynum : 2,
+				znum : 3
+			}, {
+				xmin : 1,
+				xmax : 2,
+				ymin : 1,
+				ymax : 2,
+				zmin : 1,
+				zmax : 2,
+				xnum : 1,
+				ynum : 2,
+				znum : 3
+			}, {
+				xmin : 1,
+				xmax : 2,
+				ymin : 1,
+				ymax : 2,
+				zmin : 1,
+				zmax : 2,
+				xnum : 1,
+				ynum : 2,
+				znum : 3
+			}, {
+				xmin : 1,
+				xmax : 2,
+				ymin : 1,
+				ymax : 2,
+				zmin : 1,
+				zmax : 2,
+				xnum : 1,
+				ynum : 2,
+				znum : 3
+			}
+		]
+	},
+	config : {
+		use_alpha : 0,
+		use_gamma : 1,
+		alpha0 : 1,
+		dalpha : 1,
+		alpha_coeff : 1,
+		gamma0 : 1,
+		dgamma : 1,
+		gamma_coeff : 1,
+		gamma_diff : 1
+	}
+}
